@@ -1,32 +1,33 @@
 # Hi, I’m Cole.
 
-I write [The Loh-Down](https://thelohdown.substack.com/) about markets, individual companies and what I’m doing with my own portfolio. Somewhere along the way, I got curious about how much of my research process I could build into a tool of my own.
+I’m the founder and author of [The Loh-Down](https://thelohdown.substack.com/), where I write about the markets, the economy and investing.
 
-That’s how I ended up building **The Loh-Down Command Center** for Cobra Investments, the single-family office I am trying to build for my family.
+I also created the **Loh-Down Command Center** for Cobra Investments, the single-family office I’m working to build for my family.
 
-[**Try the interactive walkthrough →**](https://colelohman.github.io/loh-down-command-center/) · [Explore the code](https://github.com/ColeLohman/loh-down-command-center)
+One of the first things I want to know when I look at my portfolio is pretty simple: **How much did I actually make?** If I put in $50,000 and the balance goes up $50,000, I haven’t made a dime.
 
-## A question I keep coming back to
+Try answering that question after a year of deposits, transfers between accounts and option premiums. Then make sure you’ve left yourself enough time to find and research the next investment idea. As far as I’m concerned, that’s not a one-person job.
 
-If a robotics company tells me it has twelve pilots underway, my first question is, “How many of those customers are paying you?”
+That’s why I put together a team of AI agents. I design the workflows, decide what each agent owns and use Codex to help implement them. I check the results against source documents and decide when an agent needs to stop and ask me for a judgment call. The investment decisions are mine.
 
-Now suppose the company corrects that number to eight. I’d like to know where I used twelve, which assumptions depended on it and whether it changes my mind. I’d also still like an answer to my first question.
+[**Move a deposit from February to December and compare returns →**](https://colelohman.github.io/portfolio-analytics-engine/)
 
-That’s the fictional example you can walk through above. It gives you a pretty good idea of what I want out of my team of AI agents.
+![Six related projects: Command Center, Agentic Council, Evidence Desk, Portfolio Analytics, Agent Evaluation and Agent Skills Lab.](architecture.svg)
 
-## My part in the build
+## What I test
 
-I designed the research workflows, divided the work among specialist agents and used Codex to help build the software. I test what comes back against the source material, figure out where the handoffs broke down and adjust the process. The investment decisions are mine.
+These are standalone projects with fictional examples. The map shows how I think about the work, not a shared production backend.
 
-I put together the [Agentic Council simulation](https://colelohman.github.io/agentic-council/) so you can see what happens when one of those handoffs goes wrong. Try **Revised source**. When the supplier changes its numbers, who needs to revisit their work? You can follow the assignment from one agent to the next or [dig into the Python code](https://github.com/ColeLohman/agentic-council).
-
-One part of that work became the [Agent Evaluation Framework](https://github.com/ColeLohman/agent-evaluation-framework). You can run it locally, change the evidence behind a report and see why the original review no longer holds up.
-
-## How much did I actually make?
-
-If I deposit $50,000 into my account and the balance goes up $50,000, I haven’t made a dime. In the [Portfolio Analytics Engine](https://colelohman.github.io/portfolio-analytics-engine/), you can move that same deposit from February to December and see why the returns change even when the dollar profit doesn’t. The portfolio is fictional, and you can [check the math in Python](https://github.com/ColeLohman/portfolio-analytics-engine).
+| Question | Try it | Source |
+| --- | --- | --- |
+| Where did the original figure go? | [Command Center](https://colelohman.github.io/loh-down-command-center/) | [JavaScript](https://github.com/ColeLohman/loh-down-command-center) |
+| Who has to revisit their work? | [Agentic Council](https://colelohman.github.io/agentic-council/) | [Python simulator](https://github.com/ColeLohman/agentic-council) |
+| What if the appendix disagrees with the release? | [Evidence Desk](https://colelohman.github.io/research-intelligence-pipeline/) | [Research Intelligence Pipeline](https://github.com/ColeLohman/research-intelligence-pipeline) |
+| Did I earn a return or just deposit money? | [Portfolio Analytics](https://colelohman.github.io/portfolio-analytics-engine/) | [Python engine](https://github.com/ColeLohman/portfolio-analytics-engine) |
+| Does a sign-off survive a correction? | [Run the offline checks](https://github.com/ColeLohman/agent-evaluation-framework#try-it-offline) | [Agent Evaluation Framework](https://github.com/ColeLohman/agent-evaluation-framework) |
+| Did the revised instructions help the model? | [Agent Skills Lab](https://colelohman.github.io/agent-skills-lab/) | [48 local Qwen3 responses](https://github.com/ColeLohman/agent-skills-lab) |
 
 ## From The Loh-Down
 
-- [Ask My Agent](https://thelohdown.substack.com/p/ask-my-agent) · My first look under the hood of the Command Center.
-- [A Few Good Agents](https://thelohdown.substack.com/p/a-few-good-agents) · How I put the team together and decided who does what.
+- [Ask My Agent](https://thelohdown.substack.com/p/ask-my-agent) · Why I started building an investment workspace.
+- [A Few Good Agents](https://thelohdown.substack.com/p/a-few-good-agents) · How I organized the team and divided the work.

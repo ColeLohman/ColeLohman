@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">How I build and test investment tools</title>
+<desc id="desc">Conceptual map of six standalone examples, grouped into research and verification.</desc>
+<defs>
+<linearGradient id="sea" x2="1" y2="1"><stop stop-color="#092329"/><stop offset="1" stop-color="#104744"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#acd5bb" opacity=".2"/></pattern>
+</defs>
+<rect width="1200" height="540" rx="24" fill="url(#sea)"/>
+<rect width="1200" height="540" rx="24" fill="url(#dots)"/>
+<g stroke="#64c5ac" fill="none" opacity=".23"><ellipse cx="1050" cy="-100" rx="180" ry="102" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="195" ry="111" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="210" ry="120" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="225" ry="129" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="240" ry="138" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="255" ry="147" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="270" ry="156" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="285" ry="165" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="300" ry="174" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="315" ry="183" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="330" ry="192" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="345" ry="201" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="360" ry="210" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="375" ry="219" transform="rotate(-20 1050 -100)"/><ellipse cx="1050" cy="-100" rx="390" ry="228" transform="rotate(-20 1050 -100)"/></g>
+<g font-family="Helvetica, sans-serif">
+<text x="48" y="50" fill="#ffce83" font-size="18" letter-spacing="4">THE LOH-DOWN   /   PROJECT MAP</text>
+<text x="46" y="111" font-size="50" font-family="Georgia, serif" fill="#fff7e7">How I build and test investment tools.</text>
+<path d="M210 229H990M210 424H990M210 229V424M600 229V424M990 229V424" stroke="#7ccdb8" stroke-width="3" stroke-dasharray="6 6"/>
+<g transform="translate(42 157)">
+<rect width="352" height="144" rx="15" fill="#12383b" stroke="#578f87"/>
+<path transform="translate(23 19)" d="M1 2h28v22H1z M1 9h28 M11 9v15" fill="none" stroke="#8bdec3" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#ffce83" font-family="monospace" font-size="18">01</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#fff9ef">Command Center</text>
+<text x="22" y="119" font-size="22" fill="#b4d3ca">Follow a correction</text>
+</g>
+<g transform="translate(424 157)">
+<rect width="352" height="144" rx="15" fill="#12383b" stroke="#578f87"/>
+<path transform="translate(23 19)" d="M4 8a4 4 0 1 0 0-8 4 4 0 1 0 0 8M24 8a4 4 0 1 0 0-8 4 4 0 1 0 0 8M14 27a4 4 0 1 0 0-8 4 4 0 1 0 0 8M7 8l5 11M21 8l-5 11M9 4h10" fill="none" stroke="#8bdec3" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#ffce83" font-family="monospace" font-size="18">02</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#fff9ef">Agentic Council</text>
+<text x="22" y="119" font-size="22" fill="#b4d3ca">Assign the follow-up</text>
+</g>
+<g transform="translate(806 157)">
+<rect width="352" height="144" rx="15" fill="#12383b" stroke="#578f87"/>
+<path transform="translate(23 19)" d="M1 2h21v23H1z M6 8h10 M6 13h6 M22 21a6 6 0 1 0 0-12 6 6 0 1 0 0 12M26 20l5 6" fill="none" stroke="#8bdec3" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#ffce83" font-family="monospace" font-size="18">03</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#fff9ef">Evidence Desk</text>
+<text x="22" y="119" font-size="22" fill="#b4d3ca">Check the source</text>
+</g>
+<g transform="translate(42 352)">
+<rect width="352" height="144" rx="15" fill="#12383b" stroke="#578f87"/>
+<path transform="translate(23 19)" d="M0 25h30M4 20v-6h4v6M13 20V8h4v12M22 20V1h4v19" fill="none" stroke="#8bdec3" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#ffce83" font-family="monospace" font-size="18">04</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#fff9ef">Portfolio Analytics</text>
+<text x="22" y="119" font-size="22" fill="#b4d3ca">Reconcile the numbers</text>
+</g>
+<g transform="translate(424 352)">
+<rect width="352" height="144" rx="15" fill="#12383b" stroke="#578f87"/>
+<path transform="translate(23 19)" d="M15 0 28 5v9Q26 22 15 28Q4 22 2 14V5Z M8 13l5 5 9-10" fill="none" stroke="#8bdec3" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#ffce83" font-family="monospace" font-size="18">05</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#fff9ef">Agent Evaluation</text>
+<text x="22" y="119" font-size="22" fill="#b4d3ca">Recheck approval</text>
+</g>
+<g transform="translate(806 352)">
+<rect width="352" height="144" rx="15" fill="#ffe0a8" stroke="#ffe0a8"/>
+<path transform="translate(23 19)" d="M1 6h28M1 15h28M1 24h28 M7 2v8M21 11v8M11 20v8" fill="none" stroke="#154e4a" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="299" y="41" fill="#154e4a" font-family="monospace" font-size="18">06</text>
+<text x="22" y="84" font-size="29" font-weight="bold" fill="#102e33">Agent Skills Lab</text>
+<text x="22" y="119" font-size="22" fill="#154e4a">Test the revised rule</text>
+</g>
+</g></svg>
