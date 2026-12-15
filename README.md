@@ -4,7 +4,7 @@ I write [The Loh-Down](https://thelohdown.substack.com/) about markets, individu
 
 That’s how I ended up building **The Loh-Down Command Center** for Cobra Investments, the single-family office I am trying to build for my family.
 
-[**Try the interactive walkthrough →**](https://lohm1108-boop.github.io/loh-down-command-center/) · [Explore the code](https://github.com/lohm1108-boop/loh-down-command-center)
+[**Try the interactive walkthrough →**](https://colelohman.github.io/loh-down-command-center/) · [Explore the code](https://github.com/ColeLohman/loh-down-command-center)
 
 ## A question I keep coming back to
 
@@ -18,9 +18,9 @@ That’s the fictional example you can walk through above. It gives you a pretty
 
 I designed the research workflows, divided the work among specialist agents and used Codex to help build the software. I test what comes back against the source material, figure out where the handoffs broke down and adjust the process. The investment decisions are mine.
 
-I put together the [Agentic Council simulation](https://lohm1108-boop.github.io/agentic-council/) so you can see what happens when one of those handoffs goes wrong. Try **Revised source**. When the supplier changes its numbers, who needs to revisit their work? You can follow the assignment from one agent to the next or [dig into the Python code](https://github.com/lohm1108-boop/agentic-council).
+I put together the [Agentic Council simulation](https://colelohman.github.io/agentic-council/) so you can see what happens when one of those handoffs goes wrong. Try **Revised source**. When the supplier changes its numbers, who needs to revisit their work? You can follow the assignment from one agent to the next or [dig into the Python code](https://github.com/ColeLohman/agentic-council).
 
-One part of that work became the [Agent Evaluation Framework](https://github.com/lohm1108-boop/agent-evaluation-framework). You can run it locally, change the evidence behind a report and see why the original review no longer holds up.
+One part of that work became the [Agent Evaluation Framework](https://github.com/ColeLohman/agent-evaluation-framework). You can run it locally, change the evidence behind a report and see why the original review no longer holds up.
 
 ## From The Loh-Down
 
