@@ -22,6 +22,10 @@ I put together the [Agentic Council simulation](https://colelohman.github.io/age
 
 One part of that work became the [Agent Evaluation Framework](https://github.com/ColeLohman/agent-evaluation-framework). You can run it locally, change the evidence behind a report and see why the original review no longer holds up.
 
+## How much did I actually make?
+
+If I deposit $50,000 into my account and the balance goes up $50,000, I haven’t made a dime. In the [Portfolio Analytics Engine](https://colelohman.github.io/portfolio-analytics-engine/), you can move that same deposit from February to December and see why the returns change even when the dollar profit doesn’t. The portfolio is fictional, and you can [check the math in Python](https://github.com/ColeLohman/portfolio-analytics-engine).
+
 ## From The Loh-Down
 
 - [Ask My Agent](https://thelohdown.substack.com/p/ask-my-agent) · My first look under the hood of the Command Center.
