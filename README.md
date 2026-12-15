@@ -2,7 +2,7 @@
 
 I write [The Loh-Down](https://thelohdown.substack.com/) about markets, individual companies and what I’m doing with my own portfolio. Somewhere along the way, I got curious about how much of my research process I could build into a tool of my own.
 
-That’s how I ended up building **The Loh-Down Command Center** for Cobra Investments, my single-family office.
+That’s how I ended up building **The Loh-Down Command Center** for Cobra Investments, the single-family office I am trying to build for my family.
 
 [**Try the interactive walkthrough →**](https://lohm1108-boop.github.io/loh-down-command-center/) · [Explore the code](https://github.com/lohm1108-boop/loh-down-command-center)
 
