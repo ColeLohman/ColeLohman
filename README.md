@@ -27,6 +27,14 @@ These are standalone projects with fictional examples. The map shows how I think
 | Does a sign-off survive a correction? | [Run the offline checks](https://github.com/ColeLohman/agent-evaluation-framework#try-it-offline) | [Agent Evaluation Framework](https://github.com/ColeLohman/agent-evaluation-framework) |
 | Did the revised instructions help the model? | [Agent Skills Lab](https://colelohman.github.io/agent-skills-lab/) | [48 local Qwen3 responses](https://github.com/ColeLohman/agent-skills-lab) |
 
+## [Engineering Notes](https://colelohman.github.io/loh-down-command-center/case-studies/)
+
+Three problems I ran into building the Command Center, and what I changed as a result.
+
+- [Who Tests the Tests?](https://colelohman.github.io/loh-down-command-center/case-studies/who-tests-the-tests.html) How two decisions I never made ended up in my investment history.
+- [I Built a Team of AI Agents. Then I Had to Hire Them a COO.](https://colelohman.github.io/loh-down-command-center/case-studies/agent-coordinator.html) Why a weekly report wasn’t enough to coordinate the work.
+- [The Difference Between Refreshing a Dashboard and Refreshing the Data](https://colelohman.github.io/loh-down-command-center/case-studies/refreshing-the-data.html) What a timestamp can and can’t tell me about my portfolio.
+
 ## From The Loh-Down
 
 - [Ask My Agent](https://thelohdown.substack.com/p/ask-my-agent) · Why I started building an investment workspace.
